@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oleksandr (Alex) Bodrov · Senior Agentic Systems Engineer · AI SDLC</title>
-  <meta name="description" content="Senior agentic systems engineer: measured AI-assisted SDLC at GiveStar (+26% output per engineer, 40% shorter development-stage cycle time), production MCP platforms, and HITL product agents.">
+  <meta name="description" content="Senior agentic systems engineer: production MCP integration platforms, backend reliability, measured AI-assisted SDLC (+26% output per engineer, 40% shorter dev-stage cycle time), and HITL product agents.">
   <meta name="author" content="Oleksandr (Alex) Bodrov">
   <meta property="og:title" content="Oleksandr (Alex) Bodrov · Senior Agentic Systems Engineer · AI SDLC">
-  <meta property="og:description" content="Measured AI-assisted SDLC outcomes at GiveStar, multi-tenant MCP platforms, HITL product agents. Founder of OhMyDesk, Trudify, and CodeBurg.">
+  <meta property="og:description" content="Production MCP integration platforms, backend reliability, measured AI-assisted SDLC outcomes at GiveStar, and HITL product agents. Founder of OhMyDesk, Trudify, and CodeBurg.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://alexbodrov.com/">
   <link rel="canonical" href="https://alexbodrov.com/">
@@ -46,7 +46,7 @@
           <h1>Oleksandr (Alex) Bodrov</h1>
           <p class="hero-title">Senior Agentic Systems Engineer · AI SDLC · Founding Engineer</p>
           <p class="hero-lead">
-            I introduced AI-assisted engineering at GiveStar by designing the orchestration agent, knowledge base, autonomous ticket-to-MR pipeline, and the measurement framework that tracked it in Linear and GitLab. Over four months post-rollout that system raised output per engineer 26% and cut development-stage cycle time 40%, while I also published the honest negative result: end-to-end lead time stayed flat at about 14 days because queueing outside the coding stage absorbed the gain.
+            I build and harden production AI integration platforms (MCP, OAuth, distributed caching, reliability) and design governed agentic SDLC systems in production: at GiveStar, my orchestration agent, cross-repo knowledge base, and ticket-to-MR pipeline raised output per engineer 26% and cut development-stage cycle time 40% while publishing the honest negative result on ~14-day end-to-end lead time. Python/FastAPI and TypeScript/React underneath.
           </p>
           <p class="founder-note">Founder behind OhMyDesk, Trudify, and CodeBurg: hands-on from product strategy and architecture to launch, users, and operations, bringing in and mentoring contributors along the way.</p>
           <div class="hero-actions">
@@ -66,8 +66,27 @@
       <div class="wrap">
         <header class="section-head">
           <h2>Experience</h2>
-          <p>Agentic SDLC and production AI systems first; earlier enterprise delivery compressed below.</p>
+          <p>Production AI integration platforms and governed agentic SDLC first; earlier enterprise delivery compressed below.</p>
         </header>
+
+        <article class="role role-featured">
+          <div class="role-top">
+            <div>
+              <h3>Senior Software Engineer, AI Integrations &amp; Platform Reliability</h3>
+              <p class="company">Viktor / Zeta Labs, independent contract (~15–20 hrs/week)</p>
+            </div>
+            <time datetime="2026-04">Apr 2026 – Present</time>
+          </div>
+          <p class="role-summary">Built and hardened MCP and native integrations, shared execution paths, and production observability for Viktor: Python/FastAPI on Modal, OAuth 2.0 lifecycles, distributed safeguards, and post-deploy verification.</p>
+          <ul>
+            <li>Implemented shared Google API discovery caching across 22 call sites, reducing observed discovery HTTP requests from about 475,000 to 3 per day in compared 24-hour production windows.</li>
+            <li>Built cross-container rate-limit fast-fail protection and dead-credential safeguards: eliminated about 51,000/day false auth errors and cut upstream calls from 5,000–6,700 to roughly 100 per scheduled run in an affected workspace; shared MCP dead-token fast-fail cut MCP errors from 992 to 277 and dead-token failures from 861 to 235 in matched 3-hour windows.</li>
+            <li>Diagnosed and mitigated an Amazon Seller Central token-renewal gap (expired-token failures down from about 6,500/day to under 300/day), eliminated 982 Google Sheets grid-limit errors in matched 22-hour windows, and shipped a least-privilege Meta pixel fix cutting owner-consent failures from 61.6% to 1.3% (list) and 74.6% to 0% (individual reads).</li>
+            <li>Delivered MCP and native connectors across commerce, ads, CRM, and productivity platforms (Shopify, Meta Ads, Amazon Seller/Ads, Modash, Triple Whale, Google Workspace) with OAuth 2.0 / API-key auth, paid-report spend controls, and a YAML simulation harness.</li>
+            <li>Added credential redaction, metadata-only result logging, and schema-only validation diagnostics without logging argument values; restored daily integration-regression detection on a 738M-row warehouse model completing in about eight minutes.</li>
+          </ul>
+          <p class="stack"><span>Stack</span> Python · FastAPI · Modal · OAuth 2.0 · MCP · ClickHouse · Axiom · pytest</p>
+        </article>
 
         <article class="role role-featured">
           <div class="role-top">
@@ -94,24 +113,6 @@
         <article class="role role-featured">
           <div class="role-top">
             <div>
-              <h3>Senior Software Engineer, AI Integrations &amp; MCP Platform</h3>
-              <p class="company">Viktor / Zeta AI, independent contract (~15–20 hrs/week)</p>
-            </div>
-            <time datetime="2026-04">Apr 2026 – Present</time>
-          </div>
-          <p class="role-summary">Owned production MCP integrations and shared-platform reliability: Python/FastAPI on Modal, OAuth hardening, multi-tenant security.</p>
-          <ul>
-            <li>Contributed across about 25 MCP integrations; owned seven end-to-end: Shopify, Meta Ads, Triple Whale, Modash, Jira, OpenRouter, and a financial API integration.</li>
-            <li>Built Python/FastAPI MCP servers on Modal with OAuth 2.0 or API-key auth; supported a broad integration surface including Hugging Face and Google Drive.</li>
-            <li>Fixed shared OAuth retry infrastructure: 72% fewer total MCP errors and 73% fewer dead-token failures in a measured 24-hour window.</li>
-            <li>Closed an over-broad default-permission gap in a multi-tenant financial integration; built a reusable YAML-driven MCP simulation/test harness.</li>
-          </ul>
-          <p class="stack"><span>Stack</span> Python · FastAPI · Modal · OAuth 2.0 · MCP · OpenRouter · Hugging Face</p>
-        </article>
-
-        <article class="role role-featured">
-          <div class="role-top">
-            <div>
               <h3>Founder &amp; Product Engineer</h3>
               <p class="company">OhMyDesk · Trudify · CodeBurg (independent)</p>
             </div>
@@ -119,11 +120,12 @@
           </div>
           <p class="role-summary">Founded, designed, built, launched, and operate three products/businesses end-to-end: from system architecture and implementation to users and day-to-day operations. Gathered and mentored a small group of contributors along the way; several went on to stronger engineering roles.</p>
           <ul>
-            <li><strong>OhMyDesk (AI-native coworking ops):</strong> shipped to about 30 workspace operators and 100 members; multilingual AI Operator Autopilot (Gemini, Supabase Edge Functions, Postgres RLS, allow-listed tools) with propose → confirm → execute → audit, grounded outputs, confidence and knowledge-gap logging, and anti-injection controls.</li>
+            <li><strong>OhMyDesk (AI-native coworking SaaS):</strong> co-founded and scaled from prototype (Aug 2025) into a revenue-generating B2B SaaS for coworking spaces across the EU; shipped a hosted Cloudflare Workers MCP server with OAuth (~40 operator tools for ChatGPT and Claude), a grounded Operator Autopilot (Postgres RLS, allow-listed tools, propose → confirm → execute → audit, anti-injection controls), and an Expo / React Native Android app on Google Play.</li>
+            <li><strong>OhMyDesk platform &amp; delivery:</strong> designed an AI-agent PR pipeline (stage tags, scheduled build/review agents, guard hooks, human-gated merges) with 54 dated production releases (Oct–Dec 2026) and 570 SQL migrations; led a rehearsed US-to-EU Supabase Postgres migration (93 tables) and integrated six payment providers, three smart-lock platforms, and country e-invoicing (Mexico CFDI 4.0, Portugal, German ZUGFeRD) across 105 Edge Functions.</li>
             <li><strong>Trudify:</strong> built and operate a multilingual services marketplace end-to-end with Next.js, DeepL, Stripe, Google Maps, and Telegram automation.</li>
             <li><strong>CodeBurg:</strong> founded and operate a technology-focused coworking business and its supporting digital product and operational systems.</li>
           </ul>
-          <p class="stack"><span>Stack</span> Gemini · Supabase · PostgreSQL / RLS · Edge Functions · TypeScript / React · Next.js · Stripe · DeepL</p>
+          <p class="stack"><span>Stack</span> Cloudflare Workers · MCP · Supabase · PostgreSQL / RLS · Edge Functions · TypeScript / React · Next.js · Expo / React Native · Stripe</p>
         </article>
 
         <div class="earlier">
@@ -188,20 +190,20 @@
         <div class="architecture-grid">
           <article class="architecture-item">
             <span class="architecture-index">01</span>
+            <h3>Production AI integration platforms</h3>
+            <p>MCP and native connectors, OAuth lifecycles, shared discovery caching, cross-container rate-limit fast-fail, bounded token recovery, privacy-safe logging, and warehouse regression checks.</p>
+            <span class="evidence">Viktor / Zeta Labs</span>
+          </article>
+          <article class="architecture-item">
+            <span class="architecture-index">02</span>
             <h3>Governed agentic SDLC</h3>
             <p>Orchestration agent, cross-repo knowledge base, ticket-to-MR pipeline, and measurement framework. Four months post-rollout: +26% MRs per engineer and development-stage cycle time cut 40%; end-to-end lead time stayed flat at about 14 days.</p>
             <span class="evidence">GiveStar</span>
           </article>
           <article class="architecture-item">
-            <span class="architecture-index">02</span>
-            <h3>Multi-tenant integration platforms</h3>
-            <p>MCP servers, OAuth and API-key lifecycles, tenant isolation, permission models, retries, simulation, and production error reduction.</p>
-            <span class="evidence">Viktor / Zeta AI</span>
-          </article>
-          <article class="architecture-item">
             <span class="architecture-index">03</span>
             <h3>Safe AI product actions</h3>
-            <p>Grounded outputs, Postgres RLS, propose-confirm-execute-audit flows, injection controls, confidence logging, and operational feedback loops.</p>
+            <p>Hosted MCP server (~40 operator tools with OAuth), grounded outputs, Postgres RLS, propose-confirm-execute-audit flows, injection controls, and staged AI-agent delivery.</p>
             <span class="evidence">OhMyDesk</span>
           </article>
           <article class="architecture-item">
@@ -232,11 +234,11 @@
           </article>
           <article class="cap">
             <h3>Backend, APIs &amp; Data</h3>
-            <p>Python · FastAPI · Node.js · NestJS · PostgreSQL · MongoDB · Supabase · REST · GraphQL · OAuth 2.0 · OpenAPI</p>
+            <p>Python · FastAPI · Node.js · NestJS · PostgreSQL · ClickHouse · MongoDB · Supabase · REST · GraphQL · OAuth 2.0 · OpenAPI · distributed caching · rate-limit safeguards</p>
           </article>
           <article class="cap">
             <h3>Platform, Quality &amp; Reliability</h3>
-            <p>Modal · AWS · Docker · Kubernetes · GitLab CI/CD · GitHub Actions · Jenkins · Playwright · Cypress · Jest · React Testing Library · Sentry · PostHog · ELK</p>
+            <p>Modal · Cloudflare Workers · AWS · Docker · Kubernetes · GitLab CI/CD · GitHub Actions · Jenkins · pytest · Vitest · Playwright · Cypress · Jest · React Testing Library · Axiom · Sentry · PostHog · ELK</p>
           </article>
         </div>
       </div>
@@ -254,7 +256,7 @@
             <div class="project-body">
               <span class="project-role">Founder · Product engineer</span>
               <h3>OhMyDesk</h3>
-              <p>AI-native coworking operations for operators: booking, payments, and an Operator Autopilot with human-confirmed actions.</p>
+              <p>Revenue-generating AI-native coworking SaaS for EU operators: bookings, billing, smart locks, country e-invoicing, hosted MCP server, and Android app.</p>
               <span class="project-link">ohmydesk.app</span>
             </div>
           </a>

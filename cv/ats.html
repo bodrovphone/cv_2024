@@ -36,18 +36,35 @@
     </header>
 
     <p class="profile">
-      I introduced AI-assisted engineering at GiveStar by designing the orchestration agent, knowledge base, autonomous ticket-to-MR pipeline, and the measurement framework that tracked it in Linear and GitLab. Over four months post-rollout that system raised output per engineer 26% and cut development-stage cycle time 40%, while I also published the honest negative result: end-to-end lead time stayed flat at about 14 days because queueing outside the coding stage absorbed the gain. Founder of OhMyDesk, Trudify, and CodeBurg. TypeScript/React product engineering with Python/FastAPI platform work.
+      Senior agentic systems engineer with over a decade shipping products. I build and harden production AI integration platforms (MCP, OAuth, distributed caching, reliability) and designed GiveStar’s AI-assisted SDLC (+26% MRs/engineer, 40% shorter dev-stage cycle time, honest negative result on ~14-day lead time). Founder of OhMyDesk, Trudify, and CodeBurg; Python/FastAPI platform work with TypeScript/React craft.
     </p>
 
     <section class="skills" aria-label="Core expertise">
       <div class="skill-group"><strong>AI &amp; Agentic Systems:</strong> AI SDLC, Claude/Anthropic, Gemini, OpenAI, MCP, knowledge systems, tool calling, grounding, guardrails, human-in-the-loop</div>
-      <div class="skill-group"><strong>Architecture &amp; System Design:</strong> multi-tenant systems, API design, OAuth 2.0, permissions, distributed workflows, caching, observability</div>
+      <div class="skill-group"><strong>Architecture &amp; Reliability:</strong> multi-tenant systems, API design, OAuth 2.0, distributed caching, rate-limit safeguards, bounded retries, privacy-safe logging</div>
       <div class="skill-group"><strong>Frontend &amp; Product:</strong> TypeScript, JavaScript, React, Next.js, Redux/RTK Query, React Query, MUI, Tailwind, Storybook, Chromatic, Webpack, Vite</div>
-      <div class="skill-group"><strong>Backend, Platform &amp; Quality:</strong> Python, FastAPI, Node.js, NestJS, PostgreSQL, MongoDB, Supabase, REST, GraphQL, Modal, AWS, Docker, Kubernetes, GitLab CI/CD, Playwright, Cypress, Jest</div>
+      <div class="skill-group"><strong>Backend, Data &amp; Quality:</strong> Python, FastAPI, Node.js, NestJS, PostgreSQL, ClickHouse, MongoDB, Supabase, REST, GraphQL, Modal, Cloudflare Workers, AWS, Docker, GitLab CI/CD, pytest, Playwright, Jest, Axiom</div>
     </section>
 
     <section class="section">
       <h2 class="section-title">Experience</h2>
+
+      <article class="role">
+        <div class="role-header">
+          <h3 class="role-title">Senior Software Engineer, AI Integrations &amp; Platform Reliability</h3>
+          <span class="role-dates">Apr 2026 – Present</span>
+        </div>
+        <p class="role-company">Viktor / Zeta Labs, independent contract (~15–20 hrs/week) | Remote</p>
+        <p class="role-summary">Built and hardened MCP/native integrations, shared execution paths, and diagnostics on Python/FastAPI and Modal.</p>
+        <ul>
+          <li>Implemented shared Google API discovery caching across 22 call sites, cutting observed discovery HTTP requests from ~475,000 to 3/day in compared 24-hour windows.</li>
+          <li>Built cross-container rate-limit fast-fail and dead-credential safeguards: eliminated ~51,000/day false auth errors and cut upstream calls from 5,000–6,700 to ~100/run; shared MCP dead-token fast-fail cut MCP errors (992 → 277) and dead-token failures (861 → 235) in matched 3-hour windows.</li>
+          <li>Mitigated an Amazon token-renewal gap (~6,500/day to &lt;300/day expired-token failures), eliminated 982 Google Sheets grid-limit errors (22-hour window), and cut Meta pixel owner-consent failures from 61.6% to 1.3% (list) and 74.6% to 0% (reads) via a least-privilege fix.</li>
+          <li>Delivered MCP and native connectors (Shopify, Meta Ads, Amazon, Modash, Triple Whale, Google Workspace) with OAuth 2.0 / API-key auth, paid-report cost controls, and a YAML simulation harness.</li>
+          <li>Added credential redaction and schema-only validation diagnostics; restored daily integration-regression detection on a 738M-row ClickHouse model (~8-minute daily check).</li>
+        </ul>
+        <p class="stack"><strong>Stack:</strong> Python, FastAPI, Modal, OAuth 2.0, MCP, ClickHouse, Axiom, pytest</p>
+      </article>
 
       <article class="role">
         <div class="role-header">
@@ -66,22 +83,6 @@
         </ul>
         <p class="stack"><strong>Stack:</strong> .NET, Next.js, React Native, TypeScript, Claude / Anthropic API, GitLab CI/CD, Linear, Playwright, PostHog, Sentry</p>
       </article>
-
-      <article class="role">
-        <div class="role-header">
-          <h3 class="role-title">Senior Software Engineer, AI Integrations &amp; MCP Platform</h3>
-          <span class="role-dates">Apr 2026 – Present</span>
-        </div>
-        <p class="role-company">Viktor / Zeta AI, independent contract (~15–20 hrs/week) | Remote</p>
-        <p class="role-summary">Owned production MCP integrations and shared-platform reliability for Viktor: Python/FastAPI servers on Modal with OAuth/API-key auth, multi-tenant security hardening, and reusable simulation tooling.</p>
-        <ul>
-          <li>Contributed across about 25 MCP integrations; owned seven end-to-end: Shopify, Meta Ads, Triple Whale, Modash, Jira, OpenRouter, and a financial API integration.</li>
-          <li>Built Python/FastAPI MCP servers on Modal with OAuth 2.0 or API-key authentication; supported a broad integration surface including Hugging Face and Google Drive.</li>
-          <li>Diagnosed shared OAuth retry infrastructure and shipped a fix that reduced total MCP errors by 72% and dead-token failures by 73% over a measured 24-hour window.</li>
-          <li>Closed an over-broad default-permission gap in a multi-tenant financial integration; built a reusable YAML-driven MCP simulation/test harness.</li>
-        </ul>
-        <p class="stack"><strong>Stack:</strong> Python, FastAPI, Modal, OAuth 2.0, MCP, OpenRouter, Hugging Face, YAML test harness</p>
-      </article>
     </section>
   </main>
 
@@ -95,13 +96,13 @@
           <span class="role-dates">Independent · ongoing</span>
         </div>
         <p class="role-company">OhMyDesk · Trudify · CodeBurg | Burgas, Bulgaria / Remote</p>
-        <p class="role-summary">Founded, designed, built, launched, and operate three products/businesses end-to-end: from system architecture and implementation to users and day-to-day operations. Gathered and mentored a small group of contributors along the way; several went on to stronger engineering roles.</p>
+        <p class="role-summary">Founded, built, and operate three products end-to-end from architecture to users, gathering and mentoring contributors along the way.</p>
         <ul>
-          <li><strong>OhMyDesk:</strong> shipped an AI-native coworking platform to about 30 operators and 100 members; built a multilingual Gemini Operator Autopilot with Postgres RLS, allow-listed tools, propose → confirm → execute → audit, grounding, and anti-injection controls.</li>
-          <li><strong>Trudify:</strong> built and operated a multilingual services marketplace end-to-end with Next.js, DeepL, Stripe, Google Maps, and Telegram automation.</li>
-          <li><strong>CodeBurg:</strong> founded and operate a technology-focused coworking business and its supporting digital product and operational systems.</li>
+          <li><strong>OhMyDesk:</strong> co-founded and scaled a revenue-generating B2B coworking SaaS for EU spaces; shipped hosted Cloudflare Workers MCP server (~40 OAuth tools for ChatGPT/Claude), grounded Operator Autopilot (Postgres RLS, propose → confirm → execute → audit), and Expo Android app on Google Play.</li>
+          <li><strong>OhMyDesk platform:</strong> staged AI-agent PR pipeline (54 dated prod releases Oct–Dec 2026, 570 SQL migrations); rehearsed US-to-EU Postgres migration (93 tables); 6 payment providers, 3 smart-lock platforms, and country e-invoicing across 105 Edge Functions.</li>
+          <li><strong>Trudify &amp; CodeBurg:</strong> built and operate a multilingual services marketplace (Next.js, Stripe, DeepL, Telegram) and a tech coworking space with its digital operations.</li>
         </ul>
-        <p class="stack"><strong>Stack:</strong> Gemini, Supabase, PostgreSQL/RLS, Edge Functions, TypeScript, React/Next.js, Stripe, DeepL, Google Maps</p>
+        <p class="stack"><strong>Stack:</strong> Cloudflare Workers, MCP, Supabase, PostgreSQL/RLS, Edge Functions, TypeScript, React/Next.js, Expo, Stripe</p>
       </article>
 
       <article class="role">

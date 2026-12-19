@@ -3,7 +3,7 @@
 **Source of truth for:** ATS PDF (`cv/ats.html`) + portfolio HTML (`index.html`)
 **Aligned to:** `docs/plans/2026-07-17-cv-refresh-design.md`, `docs/plans/2026-07-19-founder-system-design-cv-refresh.md`
 **Status:** Shipped and live. This document reflects what is actually deployed, not a draft.
-**Last updated:** 2026-09-08
+**Last updated:** 2026-12-19
 
 All facts below are locked and match the committed HTML exactly. If you edit `index.html` or `cv/ats.html`, update this file in the same change — it is meant to stay in sync, not drift into history.
 
@@ -116,25 +116,26 @@ Own GiveStar’s agentic / AI-assisted SDLC: designed the orchestration agent, c
 
 ---
 
-### Viktor / Zeta AI — Senior Software Engineer, AI Integrations & MCP Platform
+### Viktor / Zeta Labs — Senior Software Engineer, AI Integrations & Platform Reliability
 
 **Dates:** Apr 2026 – Present
 **Engagement:** Independent contract, approximately 15–20 hrs/week
-**Placement:** Page 1, second role
+**Placement:** Page 1 lead role (both PDF and web), moved above GiveStar in Dec 2026
 
 **Role summary:**
-Owned production MCP integrations and shared-platform reliability for Viktor: Python/FastAPI servers on Modal with OAuth/API-key auth, multi-tenant security hardening, and reusable simulation tooling.
+Built and hardened MCP and native integrations, shared execution paths, and production observability for Viktor: Python/FastAPI on Modal, OAuth 2.0 lifecycles, distributed safeguards, and post-deploy verification.
 
-**Bullets (4):**
+**Bullets (5):**
 
-1. Contributed across about 25 MCP integrations; owned seven end-to-end: Shopify, Meta Ads, Triple Whale, Modash, Jira, OpenRouter, and a financial API integration.
-2. Built Python/FastAPI MCP servers on Modal with OAuth 2.0 or API-key authentication; supported a broad integration surface including Hugging Face and Google Drive.
-3. Diagnosed shared OAuth retry infrastructure and shipped a fix that reduced total MCP errors by 72% and dead-token failures by 73% over a measured 24-hour window.
-4. Closed an over-broad default-permission gap in a multi-tenant financial integration; built a reusable YAML-driven MCP simulation/test harness.
+1. Implemented shared Google API discovery caching across 22 call sites, reducing observed discovery HTTP requests from about 475,000 to 3 per day in compared 24-hour production windows.
+2. Built cross-container rate-limit fast-fail protection and dead-credential safeguards: eliminated about 51,000/day false auth errors and cut upstream calls from 5,000–6,700 to roughly 100 per scheduled run in an affected workspace; shared MCP dead-token fast-fail cut MCP errors from 992 to 277 and dead-token failures from 861 to 235 in matched 3-hour windows.
+3. Diagnosed and mitigated an Amazon Seller Central token-renewal gap (expired-token failures down from about 6,500/day to under 300/day), eliminated 982 Google Sheets grid-limit errors in matched 22-hour windows, and shipped a least-privilege Meta pixel fix cutting owner-consent failures from 61.6% to 1.3% (list) and 74.6% to 0% (individual reads).
+4. Delivered MCP and native connectors across commerce, ads, CRM, and productivity platforms (Shopify, Meta Ads, Amazon Seller/Ads, Modash, Triple Whale, Google Workspace) with OAuth 2.0 / API-key auth, paid-report spend controls, and a YAML simulation harness.
+5. Added credential redaction, metadata-only result logging, and schema-only validation diagnostics without logging argument values; restored daily integration-regression detection on a 738M-row warehouse model completing in about eight minutes.
 
-**Stack (compact, once):** Python, FastAPI, Modal, OAuth 2.0, MCP, OpenRouter, Hugging Face, YAML test harness
+**Stack (compact, once):** Python, FastAPI, Modal, OAuth 2.0, MCP, ClickHouse, Axiom, pytest
 
-**Do not include:** "25 integrations built"; Google Drive as owned; Shopify App Store "live" until status confirmed; ownership of Viktor's full agent-orchestration layer.
+**Do not include:** "Built 700+ integrations"; "Single-handedly replaced Pipedream"; "586k cache hits/day" (resolutions, not proven hits); "60% faster Google tools" (local trace only); "at most 79 calls/run" (later check reached 104); Shopify/Amazon marketplace approval as live; "24-hour window" for the 992→277 / 861→235 dead-token check (it was matched 3-hour windows); ownership of Viktor's full agent-orchestration layer.
 
 ---
 
@@ -142,22 +143,23 @@ Owned production MCP integrations and shared-platform reliability for Viktor: Py
 
 **Dates:** Independent · ongoing
 **Company line:** OhMyDesk · Trudify · CodeBurg | Burgas, Bulgaria / Remote
-**Placement:** Page 2 lead role on the PDF (after GiveStar/Viktor on page 1); third role on the web Experience section — **not** competing with GiveStar for page-1 PDF real estate now that GiveStar leads with six measured AI SDLC bullets. Originally planned as a separate "OhMyDesk — Founder & Product Engineer" page-2 role plus a standalone portfolio-positioning section for Trudify/CodeBurg; those were merged into this single consolidated role so the founder story reads as one coherent block. Dates use "Independent · ongoing" instead of a calendar range, deliberately.
+**Placement:** Page 2 lead role on the PDF (after Viktor/GiveStar on page 1); third role on the web Experience section.
 
 **Role title evolution:** `Founder & Solo Product Engineer` → `Founder` → **`Founder & Product Engineer`** (current). "Solo" was cut per the style rule above. Plain "Founder" was tried but weakened the engineering signal in a title-only scan, so "Product Engineer" was added back.
 
 **Role summary:**
 Founded, designed, built, launched, and operate three products/businesses end-to-end: from system architecture and implementation to users and day-to-day operations. Gathered and mentored a small group of contributors along the way; several went on to stronger engineering roles.
 
-**Bullets (3):**
+**Bullets (4 on web, 3 compact on PDF):**
 
-1. **OhMyDesk:** shipped an AI-native coworking platform to about 30 operators and 100 members; built a multilingual Gemini Operator Autopilot with Postgres RLS, allow-listed tools, propose → confirm → execute → audit, grounding, and anti-injection controls. *(Web version additionally opens with "(AI-native coworking ops):" and lists "grounded outputs, confidence and knowledge-gap logging" instead of just "grounding" — same facts, slightly fuller wording since the web page has more room.)*
-2. **Trudify:** built and operated a multilingual services marketplace end-to-end with Next.js, DeepL, Stripe, Google Maps, and Telegram automation.
-3. **CodeBurg:** founded and operate a technology-focused coworking business and its supporting digital product and operational systems.
+1. **OhMyDesk (AI-native coworking SaaS):** co-founded and scaled from prototype (Aug 2025) into a revenue-generating B2B SaaS for coworking spaces across the EU; shipped a hosted Cloudflare Workers MCP server with OAuth (~40 operator tools for ChatGPT and Claude), a grounded Operator Autopilot (Postgres RLS, allow-listed tools, propose → confirm → execute → audit, anti-injection controls), and an Expo / React Native Android app on Google Play.
+2. **OhMyDesk platform & delivery:** designed an AI-agent PR pipeline (stage tags, scheduled build/review agents, guard hooks, human-gated merges) with 54 dated production releases (Oct–Dec 2026) and 570 SQL migrations; led a rehearsed US-to-EU Supabase Postgres migration (93 tables) and integrated six payment providers, three smart-lock platforms, and country e-invoicing (Mexico CFDI 4.0, Portugal, German ZUGFeRD) across 105 Edge Functions.
+3. **Trudify:** built and operate a multilingual services marketplace end-to-end with Next.js, DeepL, Stripe, Google Maps, and Telegram automation.
+4. **CodeBurg:** founded and operate a technology-focused coworking business and its supporting digital product and operational systems. *(Merged with Trudify into one compact bullet on the ATS PDF to preserve the 2-page budget.)*
 
-**Stack (compact, once):** Gemini, Supabase, PostgreSQL/RLS, Edge Functions, TypeScript, React/Next.js, Stripe, DeepL, Google Maps
+**Stack (compact, once):** Cloudflare Workers, MCP, Supabase, PostgreSQL/RLS, Edge Functions, TypeScript, React/Next.js, Expo / React Native, Stripe
 
-**Do not include:** Unverified AI interaction / booking / revenue / conversion metrics; planned WhatsApp, Slack, dynamic pricing, or MCP features as live; heuristic UI suggestions as model-driven AI; "solo" anywhere; Obod Soft / ObodSoft as a name.
+**Do not include:** Old "30 operators / 100 members" count, MRR/revenue/customer counts, unapproved customer names, rental module (beta, private), "compliant in 4 countries", "zero-downtime" migration, "10x productivity", hand-coded LOC claims, "solo" anywhere, Obod Soft / ObodSoft as a name.
 
 **Web-only addition:** a `role-summary` on the hero itself (the `.founder-note` blockquote) echoes this positioning in one line: "Founder behind OhMyDesk, Trudify, and CodeBurg: hands-on from product strategy and architecture to launch, users, and operations, bringing in and mentoring contributors along the way."
 
@@ -238,7 +240,7 @@ Web-only `#projects` section — cards link out, no PDF equivalent.
 
 | Project  | URL                                          | One-liner                                              | Card role tag |
 | -------- | --------------------------------------------- | ------------------------------------------------------- | -------------- |
-| OhMyDesk | [https://ohmydesk.app](https://ohmydesk.app) | AI-native coworking operations for operators             | Founder · Product engineer |
+| OhMyDesk | [https://ohmydesk.app](https://ohmydesk.app) | Revenue-generating AI-native coworking SaaS for EU operators: bookings, billing, smart locks, country e-invoicing, hosted MCP server, and Android app | Founder · Product engineer |
 | Trudify  | [https://trudify.com](https://trudify.com)   | Multilingual services marketplace                        | Founder · Full-stack engineer |
 | CodeBurg | [https://codeburg.bg](https://codeburg.bg)   | Tech-focused coworking space in Burgas                    | Founder · Builder & operator |
 
