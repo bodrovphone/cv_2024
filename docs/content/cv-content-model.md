@@ -38,7 +38,7 @@ These are decisions, not defaults — violating them is a regression, not a styl
 
 ## Headline
 
-**Current:** Senior Software Engineer · Founding Engineer · AI & Agentic Systems
+**Current:** Senior Agentic Systems Engineer · AI SDLC · Founding Engineer
 
 **Deprecated:** ~~Senior Software Engineer & Founder-Engineer — AI, Agentic Systems & System Design~~ — replaced for two reasons: "Founder-Engineer" is non-standard (the real market term is "Founding Engineer"), and the old line mashed two titles plus a tagline behind an em dash.
 
@@ -46,10 +46,10 @@ These are decisions, not defaults — violating them is a regression, not a styl
 
 ## Executive profile
 
-I introduced AI-assisted engineering at GiveStar by designing the orchestration agent, knowledge base, autonomous ticket-to-MR pipeline, and the measurement framework that tracked it in Linear and GitLab. Over four months post-rollout that system raised output per engineer 26% and cut development-stage cycle time 40%, while I also published the honest negative result: end-to-end lead time stayed flat at about 14 days because queueing outside the coding stage absorbed the gain.
+I build and harden production AI integration platforms (MCP, OAuth, distributed caching, reliability) and design governed agentic SDLC systems. At GiveStar, my orchestration agent, cross-repo knowledge base, and ticket-to-MR pipeline raised output per engineer 26% and cut development-stage cycle time 40%, while publishing the honest negative result that end-to-end lead time stayed flat at ~14 days. Python/FastAPI and TypeScript/React underneath.
 
-**Web:** those two sentences are the hero lead; a separate founder-note paragraph covers OhMyDesk / Trudify / CodeBurg.
-**PDF:** the same two sentences open the profile, then a short founder + TypeScript/React and Python/FastAPI closer for ATS keyword coverage.
+**Web:** those three sentences are the hero lead; a separate founder-note paragraph covers OhMyDesk / Trudify / CodeBurg.
+**PDF:** opens with "Senior agentic systems engineer with over a decade shipping products", keeps the same Viktor + GiveStar summary in one compact line, and closes with the founder + Python/FastAPI and TypeScript/React stack for ATS keyword coverage.
 
 **Notes**
 
